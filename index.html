@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecraft Education in user reviews</title>
+<meta name="description" content="The talk and the dataset of “The reception of Minecraft Education Edition in user reviews: an LLM-assisted thematic analysis”, Nadia Di Leo, WAILS 2026, Paris.">
+<meta name="theme-color" content="#f2ece3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect x='1' y='2' width='14' height='9' fill='%231a1416'/%3E%3Crect x='2' y='3' width='12' height='7' fill='%23f5dfe9'/%3E%3Crect x='3' y='5' width='5' height='1' fill='%23c45c8a'/%3E%3Crect x='3' y='7' width='3' height='1' fill='%23e8a44a'/%3E%3Crect x='0' y='11' width='16' height='3' fill='%231a1416'/%3E%3Crect x='1' y='12' width='14' height='1' fill='%23d8d0c4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="dataset/assets/css/style.css">
+<style>
+  .home { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; gap: 40px; padding-top: 40px; padding-bottom: 40px; }
+  .home .lead { max-width: 900px; }
+  .doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px; max-width: 1100px; }
+  .door { display: block; color: var(--ink); text-decoration: none; }
+  .door:hover { background: none; }
+  .door .win-body { display: flex; gap: 20px; align-items: center; }
+  .door .slot { width: 76px; height: 76px; }
+  .door .slot .spr { width: 48px; height: 48px; }
+  .door p { font-size: 19px; line-height: 1.3; color: var(--ink-2); }
+  .door b { display: block; font-size: 26px; line-height: 1.1; color: var(--ink); margin-bottom: 6px; }
+  .door:hover .win, .door:focus-visible .win { --acc: var(--pink-d); }
+  .door .win.amber { --acc: var(--amber); }
+  .door:hover .win.amber { --acc: var(--amber-d); }
+  @media (max-width: 760px) { .doors { grid-template-columns: minmax(0, 1fr); gap: 26px; } .door b { font-size: 22px; } .door p { font-size: 16px; } }
+</style>
+</head>
+<body>
+<main class="home wrap">
+  <div>
+    <p class="kicker"><span>Nadia Di Leo</span><span>WAILS 2026, Paris</span></p>
+    <h1 class="hero-title" style="font-size:clamp(40px,6vw,84px)">MINECRAFT EDUCATION IN USER REVIEWS</h1>
+    <p class="lead">The reception of Minecraft Education Edition in user reviews: an LLM-assisted thematic analysis. University of Foggia.</p>
+  </div>
+  <div class="doors">
+    <a class="door" href="slides/">
+      <section class="win"><div class="win-bar"><i class="bead"></i><h2 class="win-title">The slides</h2></div>
+        <div class="win-body"><span class="slot"><img class="spr" data-spr="laptop" data-s="3" alt=""></span><p><b>Open the talk</b>Arrow keys or the buttons to move through it.</p></div></section>
+    </a>
+    <a class="door" href="dataset/">
+      <section class="win amber"><div class="win-bar"><i class="bead"></i><h2 class="win-title">The dataset</h2></div>
+        <div class="win-body"><span class="slot"><img class="spr" data-spr="chest" data-s="3" alt=""></span><p><b>Explore 27,036 reviews</b>Search, filter and download the coded reviews.</p></div></section>
+    </a>
+  </div>
+</main>
+<script src="dataset/assets/js/pixels.js"></script>
+<script>WG.px.textures(); WG.px.paint();</script>
+</body>
+</html>

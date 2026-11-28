@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minecraft Education in user reviews: the dataset</title>
+<meta name="description" content="27,036 user reviews of Minecraft Education from Google Play and the App Store, coded into fifteen categories. The dataset behind Di Leo (2026), WAILS 2026, Paris. Search, filter and download the reviews.">
+<meta name="theme-color" content="#f2ece3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect x='1' y='2' width='14' height='9' fill='%231a1416'/%3E%3Crect x='2' y='3' width='12' height='7' fill='%23f5dfe9'/%3E%3Crect x='3' y='5' width='5' height='1' fill='%23c45c8a'/%3E%3Crect x='3' y='7' width='3' height='1' fill='%23e8a44a'/%3E%3Crect x='0' y='11' width='16' height='3' fill='%231a1416'/%3E%3Crect x='1' y='12' width='14' height='1' fill='%23d8d0c4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 10 8"><path d="M0 3H6V0H7V1H8V2H9V3H10V5H9V6H8V7H7V8H6V5H0Z"/></symbol>
+    <symbol id="i-down" viewBox="0 0 8 10"><path d="M3 0H5V6H8V7H7V8H6V9H5V10H3V9H2V8H1V7H0V6H3Z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 7 7"><path d="M0 0h2v1h1v1h1V1h1V0h2v2H6v1H5v1h1v1h1v2H5V6H4V5H3v1H2v1H0V5h1V4h1V3H1V2H0z"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 9 6"><path d="M0 2h1V1h1V0h1v1H2v1h1v4H0zM5 2h1V1h1V0h1v1H7v1h1v4H5z"/></symbol>
+    <symbol id="i-file" viewBox="0 0 16 18">
+      <path d="M1 0h10v1h1v1h1v1h1v1h1v14H1z" fill="#fffdf9"/>
+      <path d="M1 0h10v1H2v16h12V5h1v13H1zM11 1h1v1h1v1h1v1h1v1h-5zM12 3v1h1V3z" fill="#1a1416"/>
+      <path d="M4 7h8v1H4zM4 9h8v1H4zM4 11h8v1H4zM4 13h5v1H4z" fill="#c45c8a"/>
+    </symbol>
+    <symbol id="i-sheet" viewBox="0 0 16 18">
+      <path d="M1 0h10v1h1v1h1v1h1v1h1v14H1z" fill="#fffdf9"/>
+      <path d="M1 0h10v1H2v16h12V5h1v13H1zM11 1h1v1h1v1h1v1h1v1h-5zM12 3v1h1V3z" fill="#1a1416"/>
+      <path d="M4 7h3v2H4zM8 7h4v2H8zM4 10h3v2H4zM8 10h4v2H8zM4 13h3v2H4zM8 13h4v2H8z" fill="#e8a44a"/>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#explorer">Skip to the explorer</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top"><img class="spr" data-spr="bubble" data-s="2" alt=""><span>Minecraft Education in user reviews</span></a>
+    <nav class="top-nav" aria-label="Site">
+      <a class="btn btn-sm btn-quiet" href="../slides/">Slides</a>
+      <a class="btn btn-sm" href="#data"><svg class="ic ic-down"><use href="#i-down"/></svg> Data</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============================== HERO ============================== -->
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-text">
+      <p class="kicker"><span>The dataset</span><span>WAILS 2026, Paris</span></p>
+      <h1 class="hero-title" id="hero-title"><span id="hero-n">27,036</span> REVIEWS</h1>
+      <p class="lead">Every public English-language review of Minecraft Education on Google Play and the App Store, from September 2018 to July 2026. Each one is coded into fifteen categories and four descriptors.</p>
+      <ul class="hero-stats">
+        <li><span class="slot"><img class="spr" data-spr="phone" data-s="2" alt=""></span><p><b>24,268</b>Google Play</p></li>
+        <li><span class="slot"><img class="spr" data-spr="laptop" data-s="2" alt=""></span><p><b>2,768</b>App Store</p></li>
+        <li><span class="slot"><img class="spr" data-spr="book" data-s="2" alt=""></span><p><b>15</b>categories</p></li>
+        <li><span class="slot"><img class="spr" data-spr="person" data-s="2" alt=""></span><p><b>200</b>coded by humans</p></li>
+        <li><span class="slot"><img class="spr" data-spr="code" data-s="2" alt=""></span><p><b>26,836</b>coded by the model</p></li>
+      </ul>
+      <div class="hero-actions">
+        <a class="btn" href="#explorer">Explore the reviews <svg class="ic ic-down"><use href="#i-down"/></svg></a>
+        <button class="btn btn-quiet" type="button" data-act="random"><img class="spr" data-spr="chest" data-s="1.5" alt=""> Draw a random review</button>
+      </div>
+    </div>
+
+    <section class="win amber hq-win" aria-labelledby="hq-title">
+      <div class="win-bar"><i class="bead"></i><h2 class="win-title" id="hq-title">In their words</h2><span class="hq-pos" id="hq-pos">1 / 6</span></div>
+      <div class="win-body">
+        <blockquote class="qt" id="hq"><svg class="qm"><use href="#i-quote"/></svg><p id="hq-text"></p><footer id="hq-who"></footer></blockquote>
+        <div class="hq-actions">
+          <button class="btn btn-sm" type="button" data-act="hq-open">Read the whole review</button>
+          <span class="hq-nav">
+            <button class="btn btn-sm btn-icon btn-quiet" type="button" data-act="hq-prev" aria-label="Previous quote"><svg class="ic ic-flip"><use href="#i-arrow"/></svg></button>
+            <button class="btn btn-sm btn-icon btn-quiet" type="button" data-act="hq-next" aria-label="Next quote"><svg class="ic"><use href="#i-arrow"/></svg></button>
+          </span>
+        </div>
+        <p class="hq-note">Quoted in the talk. Excerpts are verbatim.</p>
+      </div>
+    </section>
+  </section>
+
+  <!-- ============================== FINDINGS ============================== -->
+  <section class="finds wrap" id="findings" aria-labelledby="finds-title">
+    <header class="sec-head">
+      <h2 class="sec-title" id="finds-title">START FROM A FINDING</h2>
+      <p class="sec-sub">Each card opens the explorer on the reviews behind one result of the paper. From there, change any filter.</p>
+    </header>
+    <div class="quests" id="quests"></div>
+  </section>
+
+  <!-- ============================== EXPLORER ============================== -->
+  <section class="explorer" id="explorer" aria-labelledby="ex-title">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2 class="sec-title" id="ex-title">EXPLORE THE REVIEWS</h2>
+        <p class="sec-sub">Every chart below shows the same selection. Click a bar, a block or a cell to filter by it.</p>
+      </header>
+    </div>
+    <div class="wrap ex-grid">
+
+      <aside class="win filters" id="filters" aria-labelledby="f-title">
+        <div class="win-bar"><i class="bead"></i><h2 class="win-title" id="f-title">Filters</h2><button class="win-x f-close" type="button" aria-label="Close filters" data-act="close-filters"><svg><use href="#i-x"/></svg></button></div>
+        <div class="win-body f-body">
+          <div class="f-sec">
+            <label class="f-k" for="q">Search the text</label>
+            <div class="search"><img class="spr" data-spr="search" data-s="1.5" alt=""><input id="q" type="search" placeholder="school account, crash..." autocomplete="off" spellcheck="false" enterkeyhint="search"></div>
+            <p class="f-hint">All the words must appear. Put a phrase in quotes.</p>
+          </div>
+          <div class="f-sec">
+            <p class="f-k" id="fk-cats">Categories</p>
+            <div class="inv" id="f-cats" role="group" aria-labelledby="fk-cats"></div>
+            <div class="inv-info" id="cat-info" aria-live="polite"><p class="ii-name"></p><p class="ii-def"></p></div>
+            <div class="f-row">
+              <div class="seg" role="group" aria-label="How to combine categories">
+                <button type="button" data-catmode="any" aria-pressed="true">Any of them</button><button type="button" data-catmode="all" aria-pressed="false">All of them</button>
+              </div>
+              <label class="chk"><input type="checkbox" id="prim-only"><span>Primary code only</span></label>
+            </div>
+          </div>
+          <div class="f-sec"><p class="f-k" id="fk-stars">Star rating</p><div class="opts opts-stars" data-dim="stars" role="group" aria-labelledby="fk-stars"></div></div>
+          <div class="f-sec"><p class="f-k" id="fk-sent">Sentiment</p><div class="opts" data-dim="sent" role="group" aria-labelledby="fk-sent"></div></div>
+          <div class="f-sec"><p class="f-k" id="fk-align">Against the store description</p><div class="opts" data-dim="align" role="group" aria-labelledby="fk-align"></div></div>
+          <div class="f-sec"><p class="f-k" id="fk-role">Who is writing</p><div class="opts" data-dim="role" role="group" aria-labelledby="fk-role"></div></div>
+          <div class="f-sec"><p class="f-k" id="fk-spec">Specificity</p><div class="opts" data-dim="spec" role="group" aria-labelledby="fk-spec"></div></div>
+          <div class="f-sec"><p class="f-k" id="fk-plat">Store</p><div class="opts" data-dim="plat" role="group" aria-labelledby="fk-plat"></div></div>
+          <div class="f-sec"><p class="f-k" id="fk-year">Year</p><div class="opts opts-year" data-dim="year" role="group" aria-labelledby="fk-year"></div></div>
+          <div class="f-sec"><p class="f-k" id="fk-src">Coded by</p><div class="opts" data-dim="src" role="group" aria-labelledby="fk-src"></div></div>
+          <div class="f-foot">
+            <button class="btn btn-sm btn-quiet" type="button" data-act="reset">Clear all</button>
+            <button class="btn btn-sm f-apply" type="button" data-act="close-filters">Show <span class="n-live">27,036</span></button>
+          </div>
+        </div>
+      </aside>
+
+      <div class="ex-main" id="ex-main">
+
+        <section class="win loader" id="loader" aria-live="polite">
+          <div class="win-bar"><i class="bead"></i><h2 class="win-title">Loading the reviews</h2></div>
+          <div class="win-body">
+            <p class="ld-msg" id="ld-msg">Reading 27,036 reviews from the two CSV files ...</p>
+            <div class="xp xp-lg"><i id="ld-xp"></i></div>
+            <div class="ld-local" id="ld-local" hidden>
+              <p>The files could not be fetched. This happens when the page is opened straight from the disk. Choose the two CSV files from the main folder of the repository (or drop them here):</p>
+              <label class="btn btn-sm ld-pick"><input type="file" id="ld-file" accept=".csv,text/csv" multiple hidden>Choose the CSV files</label>
+              <p class="f-hint">Or serve the main folder, for example with <code>python3 -m http.server</code>, and open /dataset/.</p>
+            </div>
+          </div>
+        </section>
+
+        <div class="status" id="status">
+          <div class="st-top">
+            <p class="st-n"><b id="st-n">27,036</b> <span id="st-unit">reviews</span></p>
+            <p class="st-meta"><span id="st-pct">100%</span> of the corpus. Mean rating <b id="st-mean">3.79</b></p>
+          </div>
+          <div class="xp" aria-hidden="true"><i id="st-xp" style="width:100%"></i></div>
+          <div class="st-chips" id="st-chips"></div>
+          <div class="st-actions">
+            <button class="btn btn-sm m-only" type="button" data-act="open-filters"><img class="spr" data-spr="funnel" data-s="1" alt=""> Filters <span class="f-count" id="f-count-a"></span></button>
+            <button class="btn btn-sm btn-quiet" type="button" data-act="random"><img class="spr" data-spr="chest" data-s="1" alt=""> Random review</button>
+            <button class="btn btn-sm btn-quiet" type="button" data-act="copy-link"><img class="spr" data-spr="link" data-s="1" alt=""> Copy link</button>
+            <button class="btn btn-sm btn-quiet" type="button" data-act="export"><svg class="ic ic-down"><use href="#i-down"/></svg> Download selection</button>
+          </div>
+        </div>
+
+        <div class="note preset-note" id="preset-note" hidden>
+          <img class="spr" id="pn-icon" alt="" width="32" height="32">
+          <div><p class="pn-title" id="pn-title"></p><p id="pn-text"></p></div>
+          <button class="win-x" type="button" aria-label="Hide this note" data-act="preset-hide"><svg><use href="#i-x"/></svg></button>
+        </div>
+
+        <section class="win map-win" id="w-map" aria-labelledby="map-title">
+          <div class="win-bar"><i class="bead"></i><h2 class="win-title" id="map-title">Every block is one review</h2></div>
+          <div class="win-body">
+            <div class="ctrls">
+              <div class="seg" role="group" aria-label="Colour the blocks by" data-ctl="color">
+                <span class="seg-k">Colour</span><button type="button" data-v="stars" aria-pressed="true">Stars</button><button type="button" data-v="sent" aria-pressed="false">Sentiment</button><button type="button" data-v="align" aria-pressed="false">Alignment</button><button type="button" data-v="plat" aria-pressed="false">Store</button>
+              </div>
+              <div class="seg" role="group" aria-label="Order the blocks by" data-ctl="order">
+                <span class="seg-k">Order</span><button type="button" data-v="date" aria-pressed="true">Date</button><button type="button" data-v="stars" aria-pressed="false">Stars</button><button type="button" data-v="cat" aria-pressed="false">Category</button>
+              </div>
+            </div>
+            <div class="map-box" id="map-box">
+              <div class="map-gutter" id="map-gutter" aria-hidden="true"></div>
+              <canvas id="map" role="img" aria-label="One block for each of the 27,036 reviews."></canvas>
+            </div>
+            <div class="legend map-legend" id="map-legend"></div>
+            <p class="w-note" id="map-note">Point at a block to read the review; click to open it. Blocks outside the selection fade out.</p>
+          </div>
+        </section>
+
+        <div class="ex-two">
+          <section class="win amber" id="w-stars" aria-labelledby="stars-title">
+            <div class="win-bar"><i class="bead"></i><h2 class="win-title" id="stars-title">Star ratings</h2></div>
+            <div class="win-body">
+              <div class="stacks" id="stacks"></div>
+              <div class="stk-x" id="stk-x"></div>
+              <p class="w-note stk-note" id="stk-note"></p>
+            </div>
+          </section>
+          <section class="win" id="w-desc" aria-labelledby="desc-title">
+            <div class="win-bar"><i class="bead"></i><h2 class="win-title" id="desc-title">Descriptors</h2></div>
+            <div class="win-body"><div class="dbars" id="dbars"></div></div>
+          </section>
+        </div>
+
+        <section class="win amber" id="w-cats" aria-labelledby="cats-title">
+          <div class="win-bar"><i class="bead"></i><h2 class="win-title" id="cats-title">Categories, by star rating</h2></div>
+          <div class="win-body">
+            <div class="hbars" id="hbars"></div>
+            <div class="legend hb-legend"><span><i class="sw s1"></i>1 star</span><span><i class="sw s2"></i>2</span><span><i class="sw s3"></i>3</span><span><i class="sw s4"></i>4</span><span><i class="sw s5"></i>5 stars</span><span class="lg-note">A review can count in more than one category</span></div>
+          </div>
+        </section>
+
+        <section class="win" id="w-time" aria-labelledby="time-title">
+          <div class="win-bar"><i class="bead"></i><h2 class="win-title" id="time-title">Reviews per month</h2></div>
+          <div class="win-body">
+            <div class="ctrls">
+              <div class="seg" role="group" aria-label="Show months as" data-ctl="tmode">
+                <span class="seg-k">Show</span><button type="button" data-v="n" aria-pressed="true">Reviews</button><button type="button" data-v="share" aria-pressed="false">Share of the month</button>
+              </div>
+              <p class="tl-peak" id="tl-peak"></p>
+            </div>
+            <div class="tl" id="tl"><div class="tl-plot" id="tl-plot"></div><div class="tl-x" id="tl-x"></div></div>
+          </div>
+        </section>
+
+        <section class="win amber" id="w-pairs" aria-labelledby="pairs-title">
+          <div class="win-bar"><i class="bead"></i><h2 class="win-title" id="pairs-title">Categories coded together</h2></div>
+          <div class="win-body">
+            <div class="pairs-cols">
+              <div class="mx" id="mx" role="grid" aria-label="Number of reviews coded with each pair of categories"></div>
+              <div class="pairs-side">
+                <p class="f-k">Most frequent pairs</p>
+                <ol class="toppairs" id="toppairs"></ol>
+                <div class="ramp" id="ramp"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="win" id="w-list" aria-labelledby="list-title">
+          <div class="win-bar"><i class="bead"></i><h2 class="win-title" id="list-title">The reviews</h2></div>
+          <div class="win-body">
+            <div class="ctrls">
+              <div class="seg seg-wrap" role="group" aria-label="Sort the reviews" data-ctl="sort">
+                <span class="seg-k">Sort</span><button type="button" data-v="help" aria-pressed="true">Most helpful</button><button type="button" data-v="new" aria-pressed="false">Newest</button><button type="button" data-v="old" aria-pressed="false">Oldest</button><button type="button" data-v="long" aria-pressed="false">Longest</button><button type="button" data-v="rand" aria-pressed="false">Shuffle</button>
+              </div>
+            </div>
+            <ol class="rvs" id="rvs"></ol>
+            <div class="more"><button class="btn btn-sm" type="button" data-act="more" id="more">Show more</button><p class="w-note" id="list-note"></p></div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== THE DATA ============================== -->
+  <section class="about wrap" id="data" aria-labelledby="data-title">
+    <header class="sec-head">
+      <h2 class="sec-title" id="data-title">THE DATA</h2>
+      <p class="sec-sub">Two CSV files, one row per review, with the same fourteen columns. Together they hold the whole corpus.</p>
+    </header>
+
+    <div class="ab-two">
+      <section class="win" aria-labelledby="files-title">
+        <div class="win-bar"><i class="bead"></i><h3 class="win-title" id="files-title">Download</h3></div>
+        <div class="win-body">
+          <a class="dl" href="../minecraft_education_reviews.csv" download>
+            <svg class="fi"><use href="#i-sheet"/></svg>
+            <span class="dl-t"><b>minecraft_education_reviews.csv</b><span>26,836 reviews coded by the model, 6.7 MB</span></span>
+          </a>
+          <a class="dl" href="../minecraft_education_validation_set.csv" download>
+            <svg class="fi"><use href="#i-sheet"/></svg>
+            <span class="dl-t"><b>minecraft_education_validation_set.csv</b><span>200 reviews coded by two human coders: the gold standard, 52 KB</span></span>
+          </a>
+          <p class="w-note">UTF-8, comma-separated, with a header row. Secondary codes are separated by a vertical bar. "Download selection" in the explorer saves the reviews you filtered, with one extra column, <code>coded_by</code>.</p>
+        </div>
+      </section>
+
+      <section class="win amber" aria-labelledby="how-title">
+        <div class="win-bar"><i class="bead"></i><h3 class="win-title" id="how-title">How the reviews were coded</h3></div>
+        <div class="win-body">
+          <ol class="steps">
+            <li><img class="spr" data-spr="star" data-s="2" alt=""><p><b>Sample.</b> 200 reviews, in proportion to store and star rating.</p></li>
+            <li><img class="spr" data-spr="duo" data-s="2" alt=""><p><b>Two coders.</b> Each coded all 200 independently. Agreement per category: κ from 0.58 to 0.91, mean 0.74.</p></li>
+            <li><img class="spr" data-spr="book" data-s="2" alt=""><p><b>Gold standard.</b> Disagreements resolved together. This is the validation file.</p></li>
+            <li><img class="spr" data-spr="code" data-s="2" alt=""><p><b>The model.</b> DeepSeek V4 Flash, prompt and settings fixed in advance. Against the gold standard: macro-F1 0.84, mean κ 0.71.</p></li>
+            <li><img class="spr" data-spr="shelf" data-s="2" alt=""><p><b>Full corpus.</b> The remaining 26,836 reviews, same configuration.</p></li>
+          </ol>
+        </div>
+      </section>
+    </div>
+
+    <section class="win cb-win" aria-labelledby="cb-title">
+      <div class="win-bar"><i class="bead"></i><h3 class="win-title" id="cb-title">The fifteen categories</h3></div>
+      <div class="win-body">
+        <p class="w-intro">Two annotators built the categories from the reviews, following reflexive thematic analysis. Every review has one primary code and can have secondary codes. Counts include both. Click a category to explore it.</p>
+        <div class="cb" id="cb"></div>
+      </div>
+    </section>
+
+    <section class="win amber" aria-labelledby="cols-title">
+      <div class="win-bar"><i class="bead"></i><h3 class="win-title" id="cols-title">Columns</h3></div>
+      <div class="win-body">
+        <dl class="cols" id="cols"></dl>
+      </div>
+    </section>
+
+    <div class="ab-two">
+      <section class="win" aria-labelledby="cite-title">
+        <div class="win-bar"><i class="bead"></i><h3 class="win-title" id="cite-title">Cite</h3></div>
+        <div class="win-body">
+          <p class="cite" id="cite-text">Di Leo, N. (2026). <i>The reception of Minecraft Education Edition in user reviews: An LLM-assisted thematic analysis</i>. Paper presented at the 3rd Workshop on Artificial Intelligence with and for Learning Sciences (WAILS 2026), Paris, France.</p>
+          <button class="btn btn-sm btn-quiet" type="button" data-act="copy-cite">Copy the reference</button>
+        </div>
+      </section>
+      <section class="win amber" aria-labelledby="care-title">
+        <div class="win-bar"><i class="bead"></i><h3 class="win-title" id="care-title">Read with care</h3></div>
+        <div class="win-body">
+          <ul class="dash">
+            <li><b>Self-selection.</b> People choose to write, often after a very good or a very bad experience. Reviews record reception, not the opinion of all users.</li>
+            <li><b>Model coding.</b> Outside the validation file, codes come from the model. They met the benchmark set in advance, but single reviews can be miscoded.</li>
+            <li><b>Scope.</b> Google Play and the App Store only, in English. The Microsoft Store, common on school Windows devices, is not included.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-text">
+      <p class="foot-name">Nadia Di Leo</p>
+      <p>University of Foggia</p>
+      <p class="foot-links"><a href="mailto:nadia.dileo@unifg.it">nadia.dileo@unifg.it</a> <a href="https://nadiadileo.neocities.org">nadiadileo.neocities.org</a> <a href="../slides/">The slides</a></p>
+    </div>
+    <div class="logos">
+      <span class="lg-tile lg-dark"><img class="lg" src="assets/img/logo-wails.svg" alt="WAILS 2026" width="146" height="64"></span>
+      <span class="lg-tile"><img class="lg" src="assets/img/logo-unifg.png" alt="University of Foggia" width="91" height="64"></span>
+      <span class="lg-tile"><img class="lg" src="assets/img/logo-sorbonne.png" alt="Sorbonne Université" width="159" height="64"></span>
+    </div>
+  </div>
+</footer>
+
+<!-- phones: the selection and the filters, always at hand -->
+<div class="mbar" id="mbar">
+  <p class="mb-n"><b class="n-live">27,036</b> <span class="mb-u">reviews</span></p>
+  <button class="btn btn-sm" type="button" data-act="open-filters"><img class="spr" data-spr="funnel" data-s="1" alt=""> Filters <span class="f-count" id="f-count-b"></span></button>
+</div>
+
+<div id="scrim" hidden></div>
+
+<section id="modal" class="win win-modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+  <div class="win-bar"><i class="bead"></i><h2 class="win-title" id="m-title">Review</h2><button class="win-x" type="button" aria-label="Close" data-act="modal-close"><svg><use href="#i-x"/></svg></button></div>
+  <div class="win-body m-body" id="m-body"></div>
+  <div class="m-foot">
+    <span class="m-nav">
+      <button class="btn btn-sm btn-icon btn-quiet" type="button" data-act="m-prev" aria-label="Previous review"><svg class="ic ic-flip"><use href="#i-arrow"/></svg></button>
+      <span class="m-pos" id="m-pos"></span>
+      <button class="btn btn-sm btn-icon btn-quiet" type="button" data-act="m-next" aria-label="Next review"><svg class="ic"><use href="#i-arrow"/></svg></button>
+    </span>
+    <button class="btn btn-sm" type="button" data-act="random"><img class="spr" data-spr="chest" data-s="1" alt=""> Draw another</button>
+  </div>
+</section>
+
+<p id="tip" class="tip" aria-hidden="true"></p>
+<p id="toast" class="toast" role="status" aria-live="polite"></p>
+<p id="live" class="sr-only" aria-live="polite"></p>
+
+<script src="assets/js/pixels.js"></script>
+<script src="assets/js/explorer.js"></script>
+</body>
+</html>

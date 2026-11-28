@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecraft Education in user reviews</title>
+<meta name="description" content="The reception of Minecraft Education Edition in user reviews: an LLM-assisted thematic analysis. A talk by Nadia Di Leo, University of Foggia, at WAILS 2026, Paris.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect x='1' y='2' width='14' height='9' fill='%231a1416'/%3E%3Crect x='2' y='3' width='12' height='7' fill='%23f5dfe9'/%3E%3Crect x='3' y='5' width='5' height='1' fill='%23c45c8a'/%3E%3Crect x='3' y='7' width='3' height='1' fill='%23e8a44a'/%3E%3Crect x='0' y='11' width='16' height='3' fill='%231a1416'/%3E%3Crect x='1' y='12' width='14' height='1' fill='%23d8d0c4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 10 8"><path d="M0 3H6V0H7V1H8V2H9V3H10V5H9V6H8V7H7V8H6V5H0Z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 7 7"><path d="M0 0h2v1h1v1h1V1h1V0h2v2H6v1H5v1h1v1h1v2H5V6H4V5H3v1H2v1H0V5h1V4h1V3H1V2H0z"/></symbol>
+    <symbol id="i-shelf" viewBox="0 0 16 14"><path d="M0 13h16v1H0zM1 2h3v11H1zM5 4h3v9H5zM9 3h2v10H9zM12 6l2-1 2 7-2 1z"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 9 6"><path d="M0 2h1V1h1V0h1v1H2v1h1v4H0zM5 2h1V1h1V0h1v1H7v1h1v4H5z"/></symbol>
+    <symbol id="i-file" viewBox="0 0 16 18">
+      <path d="M1 0h10v1h1v1h1v1h1v1h1v14H1z" fill="#fffdf9"/>
+      <path d="M1 0h10v1H2v16h12V5h1v13H1zM11 1h1v1h1v1h1v1h1v1h-5zM12 3v1h1V3z" fill="#1a1416"/>
+      <path d="M4 7h8v1H4zM4 9h8v1H4zM4 11h8v1H4zM4 13h5v1H4z" fill="#c45c8a"/>
+    </symbol>
+    <symbol id="i-pic" viewBox="0 0 16 18">
+      <path d="M1 0h10v1h1v1h1v1h1v1h1v14H1z" fill="#fffdf9"/>
+      <path d="M1 0h10v1H2v16h12V5h1v13H1zM11 1h1v1h1v1h1v1h1v1h-5zM12 3v1h1V3z" fill="#1a1416"/>
+      <path d="M4 8h8v6H4z" fill="#f5dfe9"/><path d="M4 12h2v-1h1v-1h1v1h1v1h1v-1h1v1h1v2H4z" fill="#c45c8a"/><path d="M10 9h1v1h-1z" fill="#e8a44a"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div id="stage" aria-live="off">
+
+  <!-- ============================== TITLE ============================== -->
+  <section id="scr-title" class="screen is-active" aria-label="Title screen">
+    <div class="tt-bg bleed" aria-hidden="true">
+      <img src="assets/img/cherry-grove.gif" alt="" class="px tt-gif">
+      <div class="tt-veil"></div>
+    </div>
+    <pre class="code code-l" aria-hidden="true"></pre>
+    <pre class="code code-r" aria-hidden="true"></pre>
+
+    <div class="lap-wrap" aria-hidden="true">
+      <div class="lap" id="lap">
+        <div class="lap-base">
+          <div class="base-top"><div class="kbd"></div><div class="pad"></div></div>
+          <div class="base-front"><i class="led"></i></div>
+        </div>
+        <div class="lap-lid" id="lid">
+          <div class="lid-front">
+            <div class="scr" id="scr">
+              <div class="scr-in">
+                <p class="scr-band"><span>University of Foggia</span><span>WAILS 2026, Paris</span></p>
+                <h1 class="scr-title"><span class="tt">THE RECEPTION OF</span><span class="tt">MINECRAFT EDUCATION</span><span class="tt">EDITION IN USER REVIEWS</span></h1>
+                <p class="scr-sub">An LLM-assisted thematic analysis</p>
+                <p class="scr-author">NADIA DI LEO</p>
+              </div>
+              <div class="scr-off"></div>
+            </div>
+          </div>
+          <div class="lid-back"></div>
+          <div class="lid-edge"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="title-cta">
+      <button class="btn btn-start" id="btn-start" type="button"><span class="blink">Press start</span></button>
+      <p class="hint">Enter to start, F for fullscreen</p>
+    </div>
+    <p class="sr-only">The reception of Minecraft Education Edition in user reviews: an LLM-assisted thematic analysis. Nadia Di Leo, University of Foggia. WAILS 2026, Paris.</p>
+  </section>
+
+  <!-- ============================== LIBRARY ============================== -->
+  <section id="scr-library" class="screen" aria-label="Talk library">
+    <header class="lib-head">
+      <h2 class="lib-title">Minecraft Education in user reviews</h2>
+      <p class="lib-sub">An LLM-assisted thematic analysis</p>
+    </header>
+
+    <div class="lib-scroll">
+      <div class="lib-box">
+        <div class="lib-scene" id="lib-scene">
+          <div class="wall-window" aria-hidden="true">
+            <div class="ww-view"><img src="assets/img/cherry-grove.gif" alt="" class="px"></div>
+            <div class="ww-frame"></div>
+          </div>
+          <div id="shelf">
+            <div class="plank" aria-hidden="true"></div>
+          </div>
+          <p id="hover-label" class="hover-label" aria-hidden="true"></p>
+        </div>
+      </div>
+    </div>
+
+    <a class="win lib-qr" href="https://nadiadileo.github.io/minecraft-education-reviews/dataset">
+      <div class="win-bar"><i class="bead"></i><span class="win-title">Explore the dataset</span></div>
+      <div class="win-body">
+        <svg class="qr qr-sm" viewBox="0 0 37 37" shape-rendering="crispEdges" role="img" aria-label="QR code linking to nadiadileo.github.io/minecraft-education-reviews/dataset"><path d="M0 0h7v1h-7zM8 0h1v1h-1zM10 0h1v1h-1zM12 0h1v1h-1zM14 0h3v1h-3zM19 0h2v1h-2zM26 0h3v1h-3zM30 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h1v1h-1zM13 1h2v1h-2zM16 1h4v1h-4zM21 1h1v1h-1zM23 1h3v1h-3zM30 1h1v1h-1zM36 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM12 2h1v1h-1zM16 2h3v1h-3zM21 2h2v1h-2zM24 2h1v1h-1zM27 2h1v1h-1zM30 2h1v1h-1zM32 2h3v1h-3zM36 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM12 3h4v1h-4zM18 3h1v1h-1zM22 3h1v1h-1zM25 3h4v1h-4zM30 3h1v1h-1zM32 3h3v1h-3zM36 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM17 4h1v1h-1zM23 4h1v1h-1zM25 4h4v1h-4zM30 4h1v1h-1zM32 4h3v1h-3zM36 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM13 5h2v1h-2zM17 5h1v1h-1zM19 5h1v1h-1zM25 5h2v1h-2zM28 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM30 6h7v1h-7zM8 7h4v1h-4zM14 7h2v1h-2zM20 7h2v1h-2zM23 7h2v1h-2zM26 7h3v1h-3zM0 8h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h7v1h-7zM19 8h2v1h-2zM27 8h1v1h-1zM29 8h5v1h-5zM36 8h1v1h-1zM2 9h1v1h-1zM5 9h1v1h-1zM8 9h1v1h-1zM11 9h1v1h-1zM18 9h2v1h-2zM21 9h2v1h-2zM24 9h2v1h-2zM27 9h3v1h-3zM32 9h2v1h-2zM35 9h1v1h-1zM0 10h1v1h-1zM2 10h9v1h-9zM12 10h1v1h-1zM15 10h1v1h-1zM19 10h1v1h-1zM23 10h2v1h-2zM26 10h2v1h-2zM30 10h2v1h-2zM33 10h2v1h-2zM0 11h6v1h-6zM11 11h1v1h-1zM13 11h1v1h-1zM15 11h3v1h-3zM19 11h5v1h-5zM26 11h1v1h-1zM29 11h3v1h-3zM34 11h2v1h-2zM2 12h1v1h-1zM4 12h1v1h-1zM6 12h2v1h-2zM10 12h5v1h-5zM16 12h2v1h-2zM20 12h3v1h-3zM27 12h1v1h-1zM29 12h3v1h-3zM34 12h3v1h-3zM0 13h2v1h-2zM3 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h5v1h-5zM15 13h2v1h-2zM18 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM25 13h4v1h-4zM32 13h2v1h-2zM35 13h1v1h-1zM1 14h1v1h-1zM3 14h2v1h-2zM6 14h1v1h-1zM11 14h3v1h-3zM15 14h3v1h-3zM23 14h1v1h-1zM26 14h3v1h-3zM31 14h4v1h-4zM0 15h1v1h-1zM2 15h2v1h-2zM5 15h1v1h-1zM8 15h3v1h-3zM12 15h1v1h-1zM15 15h1v1h-1zM17 15h4v1h-4zM22 15h2v1h-2zM27 15h1v1h-1zM29 15h4v1h-4zM34 15h1v1h-1zM3 16h5v1h-5zM10 16h1v1h-1zM14 16h1v1h-1zM18 16h1v1h-1zM22 16h3v1h-3zM29 16h3v1h-3zM33 16h2v1h-2zM36 16h1v1h-1zM1 17h1v1h-1zM5 17h1v1h-1zM16 17h1v1h-1zM19 17h3v1h-3zM26 17h2v1h-2zM32 17h1v1h-1zM34 17h2v1h-2zM0 18h1v1h-1zM6 18h1v1h-1zM8 18h4v1h-4zM14 18h1v1h-1zM16 18h2v1h-2zM20 18h3v1h-3zM25 18h3v1h-3zM29 18h1v1h-1zM32 18h1v1h-1zM34 18h1v1h-1zM0 19h2v1h-2zM3 19h1v1h-1zM8 19h1v1h-1zM11 19h1v1h-1zM13 19h2v1h-2zM17 19h2v1h-2zM21 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM28 19h1v1h-1zM34 19h2v1h-2zM1 20h3v1h-3zM6 20h3v1h-3zM11 20h1v1h-1zM13 20h1v1h-1zM15 20h1v1h-1zM17 20h1v1h-1zM19 20h6v1h-6zM26 20h1v1h-1zM29 20h3v1h-3zM34 20h1v1h-1zM1 21h5v1h-5zM8 21h2v1h-2zM11 21h3v1h-3zM15 21h4v1h-4zM23 21h1v1h-1zM25 21h4v1h-4zM31 21h2v1h-2zM1 22h1v1h-1zM3 22h4v1h-4zM8 22h2v1h-2zM12 22h1v1h-1zM14 22h2v1h-2zM18 22h1v1h-1zM20 22h4v1h-4zM27 22h1v1h-1zM29 22h6v1h-6zM0 23h2v1h-2zM3 23h2v1h-2zM9 23h3v1h-3zM13 23h1v1h-1zM15 23h1v1h-1zM21 23h1v1h-1zM23 23h2v1h-2zM26 23h3v1h-3zM31 23h2v1h-2zM34 23h1v1h-1zM36 23h1v1h-1zM6 24h1v1h-1zM8 24h2v1h-2zM11 24h1v1h-1zM13 24h1v1h-1zM16 24h1v1h-1zM20 24h1v1h-1zM24 24h1v1h-1zM28 24h3v1h-3zM33 24h2v1h-2zM36 24h1v1h-1zM0 25h1v1h-1zM2 25h2v1h-2zM5 25h1v1h-1zM7 25h2v1h-2zM11 25h4v1h-4zM18 25h2v1h-2zM21 25h2v1h-2zM24 25h1v1h-1zM27 25h2v1h-2zM32 25h3v1h-3zM2 26h1v1h-1zM4 26h3v1h-3zM8 26h1v1h-1zM11 26h1v1h-1zM13 26h3v1h-3zM18 26h2v1h-2zM23 26h1v1h-1zM25 26h3v1h-3zM31 26h1v1h-1zM3 27h1v1h-1zM8 27h1v1h-1zM11 27h1v1h-1zM13 27h5v1h-5zM19 27h3v1h-3zM23 27h2v1h-2zM29 27h1v1h-1zM31 27h2v1h-2zM34 27h2v1h-2zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h1v1h-1zM17 28h1v1h-1zM20 28h2v1h-2zM28 28h5v1h-5zM34 28h1v1h-1zM36 28h1v1h-1zM8 29h3v1h-3zM15 29h2v1h-2zM21 29h1v1h-1zM23 29h1v1h-1zM25 29h2v1h-2zM28 29h1v1h-1zM32 29h1v1h-1zM0 30h7v1h-7zM8 30h1v1h-1zM10 30h4v1h-4zM15 30h1v1h-1zM17 30h1v1h-1zM20 30h1v1h-1zM23 30h3v1h-3zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM0 31h1v1h-1zM6 31h1v1h-1zM9 31h1v1h-1zM11 31h1v1h-1zM15 31h1v1h-1zM17 31h2v1h-2zM20 31h1v1h-1zM22 31h2v1h-2zM26 31h1v1h-1zM28 31h1v1h-1zM32 31h3v1h-3zM0 32h1v1h-1zM2 32h3v1h-3zM6 32h1v1h-1zM8 32h2v1h-2zM12 32h1v1h-1zM15 32h1v1h-1zM18 32h1v1h-1zM22 32h2v1h-2zM28 32h9v1h-9zM0 33h1v1h-1zM2 33h3v1h-3zM6 33h1v1h-1zM9 33h1v1h-1zM11 33h4v1h-4zM16 33h1v1h-1zM19 33h3v1h-3zM23 33h1v1h-1zM25 33h3v1h-3zM29 33h3v1h-3zM33 33h2v1h-2zM36 33h1v1h-1zM0 34h1v1h-1zM2 34h3v1h-3zM6 34h1v1h-1zM9 34h2v1h-2zM13 34h2v1h-2zM16 34h3v1h-3zM20 34h1v1h-1zM23 34h5v1h-5zM29 34h2v1h-2zM33 34h1v1h-1zM0 35h1v1h-1zM6 35h1v1h-1zM9 35h4v1h-4zM14 35h1v1h-1zM17 35h1v1h-1zM21 35h1v1h-1zM23 35h2v1h-2zM26 35h1v1h-1zM32 35h4v1h-4zM0 36h7v1h-7zM8 36h3v1h-3zM12 36h1v1h-1zM14 36h2v1h-2zM17 36h6v1h-6zM24 36h1v1h-1zM27 36h1v1h-1zM29 36h3v1h-3zM34 36h3v1h-3z"/></svg>
+        <p class="qr-cap">nadiadileo.github.io/<br>minecraft-education-reviews/<br>dataset</p>
+      </div>
+    </a>
+    <div class="lib-logos">
+      <span class="lg-tile lg-dark"><img class="lg" src="assets/img/logo-wails.svg" alt="WAILS 2026" width="146" height="64"></span>
+      <span class="lg-tile"><img class="lg" src="assets/img/logo-unifg.png" alt="University of Foggia" width="91" height="64"></span>
+      <span class="lg-tile"><img class="lg" src="assets/img/logo-sorbonne.png" alt="Sorbonne Université" width="159" height="64"></span>
+    </div>
+    <div class="lib-actions">
+      <button class="btn" id="btn-continue" type="button"><span class="lbl">Start</span> <svg class="ic"><use href="#i-arrow"/></svg></button>
+      <button class="btn btn-quiet" type="button" data-act="settings">Settings</button>
+    </div>
+
+    <div id="popup" class="win win-pop" role="dialog" aria-modal="false" aria-labelledby="pop-title" hidden>
+      <div class="win-bar"><i class="bead"></i><span class="win-title" id="pop-num"></span><button class="win-x" type="button" aria-label="Close" data-act="pop-close"><svg><use href="#i-x"/></svg></button></div>
+      <div class="win-body">
+        <div class="pop-head"><img class="spr" id="pop-icon" data-s="3" alt=""><h3 id="pop-title"></h3></div>
+        <p class="pop-blurb" id="pop-blurb"></p>
+        <ol class="pop-pages" id="pop-pages"></ol>
+        <div class="pop-actions"><button class="btn" type="button" id="pop-open">Open <svg class="ic"><use href="#i-arrow"/></svg></button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== DECK ============================== -->
+  <section id="scr-deck" class="screen" aria-label="Talk">
+    <div id="pages">
+
+      <!-- ===== 01 SERIOUS BY DESIGN (1) ===== -->
+      <article class="page" id="p-serious">
+        <header class="pg-head"><h2 class="pg-title">GAMES WITH A PURPOSE</h2></header>
+        <div class="two-col sr-cols">
+          <div class="col-stack">
+            <section class="win in">
+              <div class="win-bar"><i class="bead"></i><h3 class="win-title">Serious games</h3><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+              <div class="win-body txt">
+                <p>A serious game is designed to teach. Clark Abt (1970) used the term for games with an explicit, carefully planned educational purpose, which are not meant to be played mainly for amusement.</p>
+                <p>Designers set that purpose. Whether players experience the game as learning, as play, or as both is a separate question.</p>
+              </div>
+            </section>
+            <section class="win amber in">
+              <div class="win-bar"><i class="bead"></i><h3 class="win-title">Chocolate-dipped broccoli</h3><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+              <div class="win-body txt">
+                <p>Amy Bruckman (1999) used this image for a common failure: educational content covered with a thin layer of play. Habgood and Ainsworth (2011) proposed a test for the opposite, <i>intrinsic integration</i>, where the learning content and the core game mechanic are the same action.</p>
+              </div>
+            </section>
+          </div>
+          <section class="win cut-win in">
+            <div class="win-bar"><i class="bead"></i><span class="win-title">Cut it open</span><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+            <div class="win-body">
+              <div class="cuts" id="cuts" aria-hidden="true">
+                <figure class="cut" data-kind="dip"><div class="cube-stage"><div class="cube"></div></div>
+                  <figcaption><b>Chocolate-dipped broccoli</b><span>The play stays on the surface</span></figcaption></figure>
+                <figure class="cut" data-kind="int"><div class="cube-stage"><div class="cube"></div></div>
+                  <figcaption><b>Intrinsic integration</b><span>Play and learning all the way through</span></figcaption></figure>
+              </div>
+              <div class="cut-foot">
+                <p class="legend"><span><i class="sw sw-play"></i>Play</span><span><i class="sw sw-learn"></i>Learning</span></p>
+                <button class="btn btn-sm" type="button" data-step="1" id="cut-go">Cut</button>
+              </div>
+              <p class="sr-only">Two blocks cut in half. In chocolate-dipped broccoli, play is a thin outer layer and the inside is all learning. In intrinsic integration, play and learning are mixed through the whole block.</p>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <!-- ===== 01 SERIOUS BY DESIGN (2) ===== -->
+      <article class="page" id="p-trial">
+        <header class="pg-head"><h2 class="pg-title">BEYOND THE CLASSROOM TRIAL</h2></header>
+        <div class="two-col tr-cols">
+          <div class="txt txt-lg">
+            <p class="in">Serious games are usually evaluated under supervision: controlled studies, classroom trials, learning tests. These show whether a game can teach when researchers set the conditions.</p>
+            <p class="in">They show much less about what happens after release, when anyone can install the game and nobody is observing. App store reviews come from that setting. Software engineering already treats them as data (Pagano &amp; Maalej, 2013); education research has used them far less.</p>
+            <div class="note in"><img class="spr" data-spr="person" data-s="2" alt=""><p>Reviewers select themselves, and people tend to write after a very good or a very bad experience. We read reviews as a record of reception, not as a survey of all users.</p></div>
+          </div>
+          <section class="win amber lever-win in">
+            <div class="win-bar"><i class="bead"></i><span class="win-title">Two settings</span><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+            <div class="win-body">
+              <div class="lever-row">
+                <span class="lv-lab lv-a">Classroom trial</span>
+                <button class="lever" id="lever" type="button" role="switch" aria-checked="false" aria-label="Switch between classroom trial and app store" data-step="1"><i class="lv-stick"></i><i class="lv-base"></i></button>
+                <span class="lv-lab lv-b">App store</span>
+              </div>
+              <dl class="cmp" id="cmp">
+                <div><dt>Setting</dt><dd data-a="Conditions arranged by researchers" data-b="Everyday use, after release"></dd></div>
+                <div><dt>Who takes part</dt><dd data-a="Selected participants" data-b="Anyone who installs the app"></dd></div>
+                <div><dt>Who asks</dt><dd data-a="Researchers, with set questions" data-b="Nobody: reviews are unprompted"></dd></div>
+                <div><dt>Main limit</dt><dd data-a="Says little about use after release" data-b="Reviewers select themselves"></dd></div>
+              </dl>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <!-- ===== 02 MINECRAFT EDUCATION ===== -->
+      <article class="page" id="p-mee">
+        <header class="pg-head"><h2 class="pg-title">MINECRAFT EDUCATION</h2></header>
+        <div class="two-col mee-cols">
+          <div class="txt">
+            <p class="in">Mojang and Microsoft released Minecraft Education in 2016. It keeps Minecraft’s open-ended building and adds coding tools, lesson content and classroom-management features.</p>
+            <p class="in">It runs on Windows, macOS, iPadOS and Chromebook. Full access usually depends on a Microsoft 365 Education licence provided by a school or district.</p>
+            <p class="in">The mobile versions are also listed on Google Play and the App Store. Anyone can download them there and leave a review, including students and players on their own devices.</p>
+            <div class="note in"><img class="spr" data-spr="mee" data-s="2" alt=""><p>An educational purpose, an institutional access model and public review channels meet in the same product. That makes it a good case for checking whether the purpose survives in reception.</p></div>
+          </div>
+          <section class="win craft-win in">
+            <div class="win-bar"><i class="bead"></i><span class="win-title">Crafting</span><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+            <div class="win-body">
+              <div class="craft" id="craft">
+                <div class="cr-grid">
+                  <button class="slot" type="button" data-i="0" aria-label="Minecraft’s open-ended building"></button>
+                  <button class="slot" type="button" data-i="1" aria-label="Coding tools"></button>
+                  <button class="slot" type="button" data-i="2" aria-label="Lesson content"></button>
+                  <button class="slot" type="button" data-i="3" aria-label="Classroom management"></button>
+                </div>
+                <div class="cr-arrow"><i></i></div>
+                <button class="slot slot-out" type="button" aria-label="Minecraft Education"></button>
+              </div>
+              <ul class="cr-legend" id="cr-legend">
+                <li data-i="0"><img class="spr" data-spr="grass" data-s="2" alt=""><span>Minecraft’s open-ended building</span></li>
+                <li data-i="1"><img class="spr" data-spr="code" data-s="2" alt=""><span>Coding tools</span></li>
+                <li data-i="2"><img class="spr" data-spr="book" data-s="2" alt=""><span>Lesson content</span></li>
+                <li data-i="3"><img class="spr" data-spr="board" data-s="2" alt=""><span>Classroom management</span></li>
+                <li class="cr-out"><img class="spr" data-spr="mee" data-s="2" alt=""><span>Minecraft Education</span></li>
+              </ul>
+              <button class="btn btn-sm cr-go" type="button" data-step="1">Craft</button>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <!-- ===== 03 THREE QUESTIONS ===== -->
+      <article class="page" id="p-rq">
+        <header class="pg-head">
+          <h2 class="pg-title">THREE QUESTIONS</h2>
+          <p class="pg-sub">Two are about what the reviews say. The third asks whether the method can be trusted.</p>
+        </header>
+        <div class="quests">
+          <div class="quest" data-step="1"><span class="q-icon"><img class="spr" data-spr="compass" data-s="3" alt=""></span><div class="q-text"><p class="q-k">RQ1</p><p class="q-q">What themes appear in user reviews of Minecraft Education, and how do they spread across star ratings?</p></div></div>
+          <div class="quest" data-step="2"><span class="q-icon"><img class="spr" data-spr="lock" data-s="3" alt=""></span><div class="q-text"><p class="q-k">RQ2</p><p class="q-q">To what extent do users’ concerns reflect learning value, entertainment, technical issues and access issues?</p></div></div>
+          <div class="quest" data-step="3"><span class="q-icon"><img class="spr" data-spr="torch" data-s="3" alt=""></span><div class="q-text"><p class="q-k">RQ3</p><p class="q-q">Can a large language model reproduce human thematic coding of these reviews, measured against the agreement between human coders?</p></div></div>
+        </div>
+        <div class="desk desk-rq">
+          <button class="file in" type="button" data-open="w-paper" data-step="4"><svg class="fi"><use href="#i-file"/></svg><span>paper</span></button>
+        </div>
+        <section class="win amber win-float" id="w-paper" hidden>
+          <div class="win-bar"><i class="bead"></i><span class="win-title">Di Leo (2026)</span><button class="win-x" type="button" aria-label="Close window"><svg><use href="#i-x"/></svg></button></div>
+          <div class="win-img"><img src="assets/img/paper-p1.png" alt="First page of the paper: The reception of Minecraft Education Edition in user reviews: an LLM-assisted thematic analysis, by Nadia Di Leo, University of Foggia. Abstract and the start of the introduction." width="1240" height="1088" loading="lazy"></div>
+        </section>
+      </article>
+
+      <!-- ===== 04 THE CORPUS ===== -->
+      <article class="page" id="p-corpus">
+        <header class="pg-head"><h2 class="pg-title"><span data-count="27036" data-sep="1">27,036</span> REVIEWS</h2></header>
+        <div class="two-col co-cols">
+          <div class="txt">
+            <p class="in">We collected the public English-language reviews of Minecraft Education from Google Play and the Apple App Store. Querying each store by the app’s own identifier kept out reviews of regular Minecraft.</p>
+            <p class="in">After removing duplicates and non-English texts, 27,036 reviews remained, written between September 2018 and July 2026.</p>
+            <p class="in">Ratings split at the extremes, the pattern expected from self-selected reviewers.</p>
+            <div class="note in"><img class="spr" data-spr="bubble" data-s="2" alt=""><p>Many reviews are very short: 10,815 have five words or fewer. The sample for human coding had to include them.</p></div>
+          </div>
+          <section class="win amber stack-win in">
+            <div class="win-bar"><i class="bead"></i><span class="win-title">Star ratings</span><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+            <div class="win-body">
+              <div class="stacks" id="stacks" role="img" aria-label="Star ratings of the 27,036 reviews. 1 star: 6,390. 2 stars: 1,100. 3 stars: 1,690. 4 stars: 2,995. 5 stars: 14,861."></div>
+              <p class="stk-note">Each block is 1,000 reviews</p>
+              <div class="stores" aria-label="Reviews by store: Google Play 24,268, App Store 2,768">
+                <div class="st-bar"><i class="st-gp" style="--w:89.76%"></i><i class="st-as" style="--w:10.24%"></i></div>
+                <p class="st-lab"><span><i class="sw sw-gp"></i>Google Play <b>24,268</b> <em>com.mojang.minecraftedu</em></span><span><i class="sw sw-as"></i>App Store <b>2,768</b> <em>id 1196524622</em></span></p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <!-- ===== 05 THE CODEBOOK ===== -->
+      <article class="page" id="p-codebook">
+        <header class="pg-head"><h2 class="pg-title">FIFTEEN CATEGORIES</h2></header>
+        <div class="two-col cb-cols">
+          <div class="txt">
+            <p class="in">Two annotators built the categories from the reviews themselves, following reflexive thematic analysis (Braun &amp; Clarke, 2006). Keyword searches for topics such as sign-in, multiplayer or classroom use helped them find boundary cases.</p>
+            <p class="in">A review can receive several categories. One that describes a school-account failure, a crash and a comparison with regular Minecraft gets all three.</p>
+            <p class="in">Each review also gets four descriptors. The last one, <b>alignment</b>, records whether a review supports what the official store description promises, contradicts it, does both, or cannot be compared with it.</p>
+          </div>
+          <section class="win inv-win in">
+            <div class="win-bar"><i class="bead"></i><span class="win-title">Codebook</span><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+            <div class="win-body">
+              <div class="inv" id="inv" role="listbox" aria-label="The fifteen categories"></div>
+              <div class="inv-info" id="inv-info" aria-live="polite"><p class="ii-name"></p><p class="ii-def"></p></div>
+              <div class="descs"><span class="d-k">Descriptors</span><span class="chip">Sentiment</span><span class="chip">Specificity</span><span class="chip">Speaker role</span><span class="chip chip-hi">Alignment</span></div>
+              <button class="btn btn-sm inv-go" type="button" data-step="1">Example review</button>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <!-- ===== 06 HUMANS FIRST (1) ===== -->
+      <article class="page" id="p-pipeline">
+        <header class="pg-head"><h2 class="pg-title">HUMANS FIRST, THEN THE MODEL</h2></header>
+        <p class="lead lead-wide in">Coding 27,036 reviews by hand was not feasible, and automated coding cannot be assumed to be reliable. Language models can match crowd workers on some annotation tasks (Gilardi et al., 2023), but results vary from task to task (Ziems et al., 2024). So we set a benchmark: the model could code the corpus only once its agreement with the humans was comparable to the agreement between the humans themselves.</p>
+        <div class="circuit" id="circuit">
+          <div class="wire" aria-hidden="true"><i class="dust"></i></div>
+          <div class="node" data-step="1"><span class="n-blk"><img class="spr" data-spr="star" data-s="3" alt=""></span><p class="n-t">Sample</p><p class="n-d">200 reviews, in proportion to platform and star rating</p></div>
+          <div class="node" data-step="2"><span class="n-blk"><img class="spr" data-spr="duo" data-s="3" alt=""></span><p class="n-t">Two coders</p><p class="n-d">Each codes all 200 independently</p></div>
+          <div class="node" data-step="3"><span class="n-blk"><img class="spr" data-spr="book" data-s="3" alt=""></span><p class="n-t">Gold standard</p><p class="n-d">Disagreements resolved together</p></div>
+          <div class="node" data-step="4"><span class="n-blk"><img class="spr" data-spr="code" data-s="3" alt=""></span><p class="n-t">The model</p><p class="n-d">DeepSeek V4 Flash, high reasoning effort, prompt and settings fixed in advance</p></div>
+          <div class="node node-gate" data-step="5"><span class="n-blk"><i class="lamp"></i></span><p class="n-t">Benchmark</p><p class="n-d">Close enough to human agreement?</p></div>
+          <div class="node" data-step="6"><span class="n-blk"><img class="spr" data-spr="shelf" data-s="3" alt=""></span><p class="n-t">Full corpus</p><p class="n-d">27,036 reviews, same configuration</p></div>
+        </div>
+      </article>
+
+      <!-- ===== 06 HUMANS FIRST (2) ===== -->
+      <article class="page" id="p-gate">
+        <header class="pg-head"><h2 class="pg-title">DID THE MODEL PASS?</h2></header>
+        <div class="two-col gt-cols">
+          <div class="txt">
+            <p class="in">Between the two human coders, agreement per category ranged from 0.58 to 0.91, with a mean of 0.74: substantial agreement on the scale of Landis and Koch (1977).</p>
+            <p class="in">Against the gold standard, the model reached a macro-F1 of 0.84 and a mean κ of 0.71. Both met the criteria set before the test: macro-F1 of at least 0.80, and agreement comparable to the human benchmark.</p>
+            <p class="in">The model was weakest at the same boundaries that gave the human coders most trouble: general rejection versus specific complaints, and brief reactions versus general praise. The overlap suggests that part of the difficulty lies in the categories themselves.</p>
+          </div>
+          <div class="col-stack">
+            <section class="win gauge-win in">
+              <div class="win-bar"><i class="bead"></i><span class="win-title">Agreement, Cohen’s κ</span><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+              <div class="win-body">
+                <p class="g-def">κ measures agreement after removing what chance alone would produce. 0 is chance level, 1 is perfect agreement.</p>
+                <div class="gauge" id="g-kappa" role="img" aria-label="Kappa scale from 0 to 1. Human coders: range 0.58 to 0.91, mean 0.74. Model against the gold standard: mean 0.71.">
+                  <p class="g-zl" style="--v:.505">moderate</p><p class="g-zl" style="--v:.71">substantial</p><p class="g-zl" style="--v:.905">almost perfect</p>
+                  <div class="g-track"><i class="g-zone" style="--a:.41;--b:.61"></i><i class="g-zone z2" style="--a:.61;--b:.81"></i><i class="g-zone z3" style="--a:.81;--b:1"></i><i class="g-range" style="--a:.58;--b:.91"><span>range between humans</span></i></div>
+                  <span class="g-end g-0">0</span><span class="g-end g-1">1</span>
+                  <div class="g-mark g-human" style="--v:.74" data-step="1"><i></i><span>Humans <b>0.74</b></span></div>
+                  <div class="g-mark g-model" style="--v:.71" data-step="2"><i></i><span>Model <b>0.71</b></span></div>
+                </div>
+              </div>
+            </section>
+            <section class="win amber gauge-win in">
+              <div class="win-bar"><i class="bead"></i><span class="win-title">Macro-F1</span><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+              <div class="win-body">
+                <p class="g-def">F1 balances missed labels against wrong ones. Macro-F1 averages it across categories, so rare categories count as much as frequent ones.</p>
+                <div class="gauge gauge-f1" id="g-f1" role="img" aria-label="Macro-F1 from 0 to 1. Threshold set in advance: 0.80. Model: 0.84.">
+                  <p class="g-thr-l" style="--v:.8">threshold 0.80</p>
+                  <div class="g-track"><i class="g-fill" style="--v:.84"></i><i class="g-thr" style="--v:.8"></i></div>
+                  <span class="g-end g-0">0</span><span class="g-end g-1">1</span>
+                  <div class="g-mark g-model" style="--v:.84" data-step="3"><i></i><span>Model <b>0.84</b></span></div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== 07 BRIEF REACTIONS ===== -->
+      <article class="page" id="p-thin">
+        <header class="pg-head"><h2 class="pg-title">MOST REVIEWS SAY VERY LITTLE</h2></header>
+        <div class="two-col th-cols">
+          <div class="txt">
+            <p class="in">Overall, sentiment leans positive: 51% of reviews are positive and 31% negative.</p>
+            <p class="in">The largest category, though, is the brief reaction: “good”, “nice”, “love it”. It covers 10,566 reviews, 39% of the corpus. These reviews are 74% positive, with a mean rating of 4.24, and 99% of them cannot be compared with the store description.</p>
+            <p class="in">Much of the corpus’s positivity therefore comes from reviews that give no reasons. Evidence about the app’s educational claims has to come from the smaller, specific categories.</p>
+          </div>
+          <section class="win map-win in">
+            <div class="win-bar"><i class="bead"></i><span class="win-title">All 27,036 reviews</span><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+            <div class="win-body">
+              <div class="senti" role="img" aria-label="Sentiment: positive 51.0%, negative 31.5%, mixed 11.0%, neutral or unclear 6.6%.">
+                <div class="se-bar"><i class="se-pos" style="--w:51.01%"></i><i class="se-neg" style="--w:31.46%"></i><i class="se-mix" style="--w:10.96%"></i><i class="se-neu" style="--w:6.57%"></i></div>
+                <p class="legend"><span><i class="sw se-pos"></i>Positive 51%</span><span><i class="sw se-neg"></i>Negative 31%</span><span><i class="sw se-mix"></i>Mixed 11%</span><span><i class="sw se-neu"></i>Unclear 7%</span></p>
+              </div>
+              <div class="rmap-box">
+                <canvas class="rmap" id="map-thin" width="416" height="416" role="img" aria-label="A grid of 2,704 squares, one for every ten reviews. 1,057 squares are brief reactions, and 786 of those are positive."></canvas>
+                <div class="chat" aria-hidden="true"><p>good</p><p>nice</p><p>love it</p><p>trash</p></div>
+              </div>
+              <p class="legend rm-legend"><span><i class="sw sw-brief"></i>Brief reaction</span><span class="rm-pos"><i class="sw sw-briefpos"></i>of which positive</span><span class="rm-unit">Each square is 10 reviews</span></p>
+              <span hidden data-step="1" data-map="thin" data-phase="1"></span>
+              <span hidden data-step="2" data-map="thin" data-phase="2"></span>
+            </div>
+          </section>
+        </div>
+        <p class="cite in">From here on, figures come from the model-assisted coding. A review can count in more than one category.</p>
+      </article>
+
+      <!-- ===== 08 ONE-STAR REVIEWS ===== -->
+      <article class="page" id="p-stars">
+        <header class="pg-head"><h2 class="pg-title">WHERE THE ONE-STAR REVIEWS GATHER</h2></header>
+        <div class="two-col st-cols">
+          <div class="txt">
+            <p class="in">Negative reviews are not spread evenly across topics. They concentrate in two categories, both about getting into the app and making it work.</p>
+            <div class="stat in" data-c="access"><img class="spr" data-spr="key" data-s="2" alt=""><div><p class="stat-n">Access and licence</p><p class="stat-v">4,317 reviews (16%). Mean rating 2.18, 77% negative</p></div></div>
+            <div class="stat in" data-c="tech"><img class="spr" data-spr="bug" data-s="2" alt=""><div><p class="stat-n">Technical problems</p><p class="stat-v">4,774 reviews (18%). Mean rating 2.31, 74% negative</p></div></div>
+            <p class="in">General rejection and trust and safety have even larger shares of one-star ratings (77% and 70%), but they are much smaller (1,307 and 160 reviews), and general rejection names no specific problem.</p>
+          </div>
+          <section class="win amber bars-win in">
+            <div class="win-bar"><i class="bead"></i><span class="win-title">Reviews per category, by star rating</span><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+            <div class="win-body">
+              <div class="hbars" id="hbars" role="img" aria-label="Horizontal bars, one per category, length proportional to the number of reviews and split by star rating."></div>
+              <p class="legend hb-legend"><span><i class="sw s1"></i>1 star</span><span><i class="sw s2"></i>2</span><span><i class="sw s3"></i>3</span><span><i class="sw s4"></i>4</span><span><i class="sw s5"></i>5 stars</span></p>
+              <span hidden data-step="1" data-hb="1"></span>
+              <span hidden data-step="2" data-hb="2"></span>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <!-- ===== 09 PROMISE AND RECEPTION ===== -->
+      <article class="page" id="p-align">
+        <header class="pg-head">
+          <h2 class="pg-title">PROMISE AND RECEPTION</h2>
+          <p class="pg-sub">Most reviews (64%) cannot be compared with the store description. Those that can fall into three patterns, depending on the topic.</p>
+        </header>
+        <div class="regimes">
+          <section class="regime" data-step="1">
+            <div class="r-sign"><span>Confirms</span></div>
+            <div class="r-body">
+              <div class="abar" data-c="class"></div>
+              <div class="abar" data-c="worlds"></div>
+              <p class="r-stat">Classroom learning: 1,504 reviews, mean rating 4.50, the highest of the specific categories</p>
+              <blockquote class="qt"><svg class="qm"><use href="#i-quote"/></svg><p>I use it for teaching my students learn about coding. My students love this game ... As a teacher a think this game is the best for learning</p><footer>A teacher</footer></blockquote>
+            </div>
+          </section>
+          <section class="regime" data-step="2">
+            <div class="r-sign"><span>Divided</span></div>
+            <div class="r-body">
+              <div class="abar" data-c="multi"></div>
+              <p class="r-stat">Multiplayer: 1,505 reviews, mean rating 3.87. Agreement and disagreement almost even</p>
+              <blockquote class="qt"><svg class="qm"><use href="#i-quote"/></svg><p>Game based education is nice but having these disconnection errors isn’t helping them learn. EDIT: Stopped using this</p><footer>A teacher</footer></blockquote>
+            </div>
+          </section>
+          <section class="regime" data-step="3">
+            <div class="r-sign"><span>Contradicts</span></div>
+            <div class="r-body">
+              <div class="abar" data-c="access"></div>
+              <div class="abar" data-c="tech"></div>
+              <p class="r-stat">Access and licence: 4,317 reviews, mean rating 2.18. Technical problems: 4,774 reviews, mean rating 2.31</p>
+              <blockquote class="qt"><svg class="qm"><use href="#i-quote"/></svg><p>Everytime I try to load into this app it starts with the red Mojang screen then slowly fades into a black screen not allowing me to play ... I need to finish a school project on this in a week</p><footer>A student</footer></blockquote>
+            </div>
+          </section>
+        </div>
+        <p class="legend al-legend in"><span><i class="sw al0"></i>Agreement</span><span><i class="sw al1"></i>Mixed</span><span><i class="sw al2"></i>Disagreement</span><span><i class="sw al3"></i>Cannot be compared</span><span class="al-note">Quotes are verbatim</span></p>
+      </article>
+
+      <!-- ===== 10 FREE MINECRAFT? ===== -->
+      <article class="page" id="p-free">
+        <header class="pg-head"><h2 class="pg-title">SCHOOL PLATFORM OR FREE MINECRAFT?</h2></header>
+        <div class="two-col fr-cols">
+          <div class="txt">
+            <p class="in">Reviewers do not agree on what the app is. 3,737 reviews (14%) compare it with regular Minecraft, often treating it as a free version of the game.</p>
+            <p class="in">The comparison works in both directions. Next to general praise, familiarity and free access count in the app’s favour. Next to feature requests and access complaints, the same expectations turn into shortcomings.</p>
+            <p class="in">Feature requests and update complaints are often mixed in tone (38% and 48% mixed sentiment): missing features read as signs that the app lags behind the consumer game.</p>
+            <blockquote class="qt in"><svg class="qm"><use href="#i-quote"/></svg><p>The real Minecraft is 7 dollars so I can’t get that ... it’s literally just two minutes of a lesson and no free will</p><footer>A reviewer</footer></blockquote>
+          </div>
+          <section class="win net-win in">
+            <div class="win-bar"><i class="bead"></i><span class="win-title">Coded together with “free Minecraft”</span><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+            <div class="win-body">
+              <div class="net" id="net">
+                <svg class="net-svg" viewBox="0 0 640 430" aria-hidden="true"></svg>
+                <div class="nn nn-c" style="left:70px;top:178px"><img class="spr" data-spr="grass" data-s="4" alt=""><p>Free Minecraft<b>3,737</b></p></div>
+                <div class="nn" data-k="pos" style="left:470px;top:22px"><img class="spr" data-spr="heart" data-s="3" alt=""><p>General praise</p></div>
+                <div class="nn" data-k="feat" style="left:470px;top:184px"><img class="spr" data-spr="plus" data-s="3" alt=""><p>Feature requests</p></div>
+                <div class="nn" data-k="access" style="left:470px;top:330px"><img class="spr" data-spr="key" data-s="3" alt=""><p>Access and licence</p></div>
+              </div>
+              <p class="net-note">Line thickness: reviews coded with both categories</p>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <!-- ===== 11 PARENTS AND TEACHERS ===== -->
+      <article class="page" id="p-adults">
+        <header class="pg-head"><h2 class="pg-title">PARENTS AND TEACHERS</h2></header>
+        <div class="two-col ad-cols">
+          <div class="txt">
+            <p class="in">The stores reach individual downloaders far more than classrooms. The model identified 400 reviews written by parents or caregivers and 73 by teachers: together, 1.75% of the corpus.</p>
+            <p class="in">Adult reviews are mostly positive and cluster in general praise and classroom learning. They also report institutional limits: access, the comparison with regular Minecraft, technical problems.</p>
+            <p class="in">Homeschooling families show the boundary clearly. They accept the educational premise but cannot get past the school-account requirement.</p>
+            <blockquote class="qt in"><svg class="qm"><use href="#i-quote"/></svg><p>i get the fact that this a education game but not being able to use with a personal account then what can the people who teach there kids from home ... i dont have a school account to log into this game to help them</p><footer>A parent</footer></blockquote>
+          </div>
+          <section class="win amber map-win in">
+            <div class="win-bar"><i class="bead"></i><span class="win-title">All 27,036 reviews</span><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+            <div class="win-body">
+              <div class="rmap-box"><canvas class="rmap" id="map-adults" width="416" height="416" role="img" aria-label="A grid of 2,704 squares, one for every ten reviews. 40 squares are reviews by parents or caregivers, 7 by teachers."></canvas><p class="rm-call" aria-hidden="true">473 reviews, 1.75%</p></div>
+              <p class="legend rm-legend"><span><i class="sw sw-parent"></i>Parents 400</span><span><i class="sw sw-teacher"></i>Teachers 73</span><span class="rm-unit">Each square is 10 reviews</span></p>
+              <span hidden data-step="1" data-map="adults" data-phase="1"></span>
+              <span hidden data-step="2" data-map="adults" data-phase="2"></span>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <!-- ===== 12 WHERE THE GAP OPENS ===== -->
+      <article class="page page-dark" id="p-gap">
+        <header class="pg-head"><h2 class="pg-title">THE GAP OPENS BEFORE THE LESSON</h2></header>
+        <div class="two-col gp-cols">
+          <div class="txt">
+            <p class="in">Where reviews describe classroom use, learning and play appear together, as the store description promises. The strongest contradiction lies elsewhere: users cannot sign in, cannot stay connected, cannot run the app on a school device, or cannot join a sibling from another school in the same world.</p>
+            <p class="in">Access and technical problems are the most frequent pair in the corpus, coded together in 1,606 reviews; multiplayer and technical problems in 439. To a user, a licensing rule and a crash often look like one barrier.</p>
+            <p class="in">For a serious game that reaches students through school licences and many devices, this infrastructure is part of its educational reception. The gap we found lies between pedagogical aims and operating conditions.</p>
+          </div>
+          <div class="gates" id="gates">
+            <div class="gate" data-step="1"><p class="g-k">Sign in</p><p class="g-msg">“not being able to use with a personal account”</p><p class="g-c">Access and licence</p></div>
+            <div class="gate" data-step="2"><p class="g-k">Load the game</p><p class="g-msg">“a black screen not allowing me to play”</p><p class="g-c">Technical problems</p></div>
+            <div class="gate" data-step="3"><p class="g-k">Join a world</p><p class="g-msg">“the game won’t let us join each other and it says outdated client”</p><p class="g-c">Multiplayer</p></div>
+            <div class="gate" data-step="4"><p class="g-k">Stay connected</p><p class="g-msg">“these disconnection errors isn’t helping them learn”</p><p class="g-c">Multiplayer and technical problems</p></div>
+            <div class="gate gate-goal"><img class="spr" data-spr="board" data-s="3" alt=""><div><p class="g-k">The lesson</p><p class="g-msg">Reviews about classroom use: 74% agree with the store description</p></div></div>
+          </div>
+        </div>
+        <div class="desk desk-gap">
+          <button class="file in" type="button" data-open="w-cloud" data-step="5"><svg class="fi"><use href="#i-pic"/></svg><span>wordcloud</span></button>
+        </div>
+        <section class="win win-float" id="w-cloud" hidden>
+          <div class="win-bar"><i class="bead"></i><span class="win-title">Most frequent words in the corpus</span><button class="win-x" type="button" aria-label="Close window"><svg><use href="#i-x"/></svg></button></div>
+          <div class="win-img"><img src="assets/img/wordcloud.png" alt="Word cloud of the corpus. The largest words are school, sign, free, account, update, work, download, friend, fix and amazing." width="1473" height="818" loading="lazy"></div>
+        </section>
+      </article>
+
+      <!-- ===== 13 LIMITS AND NEXT STEPS ===== -->
+      <article class="page" id="p-limits">
+        <header class="pg-head"><h2 class="pg-title">WHAT REVIEWS CANNOT SHOW</h2></header>
+        <div class="two-col lm-cols">
+          <section class="win in">
+            <div class="win-bar"><i class="bead"></i><h3 class="win-title">Limits</h3><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+            <div class="win-body txt">
+              <ul class="dash">
+                <li><b>Self-selection.</b> People choose to write, often when very satisfied or very frustrated, so the five-star and one-star poles partly reflect who writes.</li>
+                <li><b>Channel fit.</b> The stores mostly reach individual downloaders, and only 73 reviews come from teachers. Access complaints partly record individuals meeting a system built for institutions.</li>
+                <li><b>Scope.</b> Google Play and the App Store only, in English. The Microsoft Store was left out because no extraction tool was available, which under-represents the Windows devices common in schools.</li>
+              </ul>
+            </div>
+          </section>
+          <section class="win amber fog-win in">
+            <div class="win-bar"><i class="bead"></i><h3 class="win-title">Next steps</h3><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+            <div class="win-body">
+              <div class="fog" id="fog">
+                <div class="fz fz-done"><p>This study</p><span>Google Play and App Store, English</span></div>
+                <button class="fz" type="button" data-step="1"><p>Microsoft Store</p><span>Windows deployments in schools</span></button>
+                <button class="fz" type="button" data-step="2"><p>Other languages</p><span>Non-English storefronts</span></button>
+                <button class="fz" type="button" data-step="3"><p>Teachers and institutions</p><span>Surveys, deployment reports, classroom logs</span></button>
+                <button class="fz" type="button" data-step="4"><p>Classrooms</p><span>Experiments with students, already under way</span></button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <!-- ===== 14 THREE ANSWERS ===== -->
+      <article class="page" id="p-answers">
+        <header class="pg-head"><h2 class="pg-title">THREE ANSWERS</h2></header>
+        <div class="toasts">
+          <div class="toast" data-step="1"><span class="q-icon"><img class="spr" data-spr="compass" data-s="3" alt=""></span><div class="q-text"><p class="q-k">RQ1 answered</p><p class="q-q">The two ends of the rating scale carry different evidence. Five-star reviews are largely brief approval; one-star reviews concentrate in specific complaints about access and technical problems.</p></div></div>
+          <div class="toast" data-step="2"><span class="q-icon"><img class="spr" data-spr="lock" data-s="3" alt=""></span><div class="q-text"><p class="q-k">RQ2 answered</p><p class="q-q">Reviews about classroom use describe learning and play together, as the store description promises. The gap opens earlier, in sign-in, licences, devices and connections.</p></div></div>
+          <div class="toast" data-step="3"><span class="q-icon"><img class="spr" data-spr="torch" data-s="3" alt=""></span><div class="q-text"><p class="q-k">RQ3 answered</p><p class="q-q">Yes, within the criteria set in advance: macro-F1 0.84 and κ 0.71, against 0.74 between humans. The coding reached all 27,036 reviews without lowering the standard applied to human coders.</p></div></div>
+        </div>
+        <div class="ans-trophy" aria-hidden="true"><img class="spr" data-spr="trophy" data-s="8" alt=""><p>3 of 3</p></div>
+      </article>
+
+      <!-- ===== 15 THE SLIDES ===== -->
+      <article class="page" id="p-slides">
+        <div class="two-col ds-cols">
+          <div class="ds-text">
+            <h2 class="pg-title in">SEE THE SLIDES AGAIN</h2>
+            <p class="lead in">Scan the code to open these slides again on your own device.</p>
+            <a class="ds-url in" href="https://nadiadileo.github.io/minecraft-education-reviews/slides">nadiadileo.github.io/minecraft-education-reviews/slides</a>
+          </div>
+          <div class="chest-box" id="chest-box">
+            <div class="qr-rise" id="qr-rise">
+              <svg class="qr" viewBox="0 0 37 37" shape-rendering="crispEdges" role="img" aria-label="QR code linking to nadiadileo.github.io/minecraft-education-reviews/slides"><path d="M0 0h7v1h-7zM8 0h4v1h-4zM15 0h2v1h-2zM18 0h2v1h-2zM22 0h1v1h-1zM24 0h1v1h-1zM26 0h3v1h-3zM30 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h5v1h-5zM17 1h2v1h-2zM20 1h2v1h-2zM25 1h1v1h-1zM28 1h1v1h-1zM30 1h1v1h-1zM36 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h3v1h-3zM15 2h9v1h-9zM28 2h1v1h-1zM30 2h1v1h-1zM32 2h3v1h-3zM36 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h2v1h-2zM11 3h1v1h-1zM15 3h2v1h-2zM18 3h2v1h-2zM22 3h2v1h-2zM25 3h4v1h-4zM30 3h1v1h-1zM32 3h3v1h-3zM36 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM14 4h3v1h-3zM21 4h1v1h-1zM23 4h1v1h-1zM26 4h3v1h-3zM30 4h1v1h-1zM32 4h3v1h-3zM36 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM12 5h2v1h-2zM18 5h2v1h-2zM21 5h2v1h-2zM25 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM36 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM30 6h7v1h-7zM8 7h1v1h-1zM10 7h1v1h-1zM12 7h3v1h-3zM17 7h2v1h-2zM20 7h1v1h-1zM22 7h3v1h-3zM27 7h2v1h-2zM0 8h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h2v1h-2zM18 8h2v1h-2zM22 8h1v1h-1zM24 8h1v1h-1zM27 8h7v1h-7zM36 8h1v1h-1zM2 9h1v1h-1zM5 9h1v1h-1zM7 9h2v1h-2zM10 9h2v1h-2zM13 9h1v1h-1zM16 9h1v1h-1zM19 9h3v1h-3zM25 9h5v1h-5zM32 9h2v1h-2zM35 9h1v1h-1zM4 10h3v1h-3zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM20 10h1v1h-1zM26 10h2v1h-2zM30 10h2v1h-2zM33 10h2v1h-2zM0 11h2v1h-2zM3 11h1v1h-1zM7 11h2v1h-2zM10 11h1v1h-1zM17 11h1v1h-1zM21 11h2v1h-2zM24 11h1v1h-1zM26 11h1v1h-1zM29 11h3v1h-3zM34 11h2v1h-2zM4 12h1v1h-1zM6 12h1v1h-1zM15 12h3v1h-3zM19 12h5v1h-5zM27 12h1v1h-1zM29 12h3v1h-3zM34 12h3v1h-3zM0 13h1v1h-1zM2 13h1v1h-1zM10 13h3v1h-3zM15 13h4v1h-4zM23 13h1v1h-1zM26 13h3v1h-3zM32 13h2v1h-2zM35 13h1v1h-1zM0 14h1v1h-1zM3 14h1v1h-1zM6 14h3v1h-3zM10 14h3v1h-3zM15 14h2v1h-2zM18 14h1v1h-1zM21 14h3v1h-3zM27 14h2v1h-2zM31 14h4v1h-4zM1 15h2v1h-2zM5 15h1v1h-1zM10 15h2v1h-2zM14 15h2v1h-2zM19 15h3v1h-3zM23 15h1v1h-1zM26 15h2v1h-2zM29 15h4v1h-4zM34 15h1v1h-1zM0 16h2v1h-2zM4 16h1v1h-1zM6 16h1v1h-1zM10 16h2v1h-2zM13 16h2v1h-2zM16 16h1v1h-1zM20 16h1v1h-1zM23 16h1v1h-1zM29 16h3v1h-3zM33 16h2v1h-2zM36 16h1v1h-1zM0 17h6v1h-6zM7 17h2v1h-2zM11 17h3v1h-3zM18 17h2v1h-2zM21 17h2v1h-2zM24 17h1v1h-1zM26 17h2v1h-2zM32 17h1v1h-1zM34 17h2v1h-2zM0 18h1v1h-1zM2 18h2v1h-2zM6 18h2v1h-2zM10 18h2v1h-2zM13 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM19 18h1v1h-1zM21 18h7v1h-7zM29 18h1v1h-1zM32 18h1v1h-1zM34 18h1v1h-1zM0 19h1v1h-1zM4 19h2v1h-2zM11 19h3v1h-3zM15 19h7v1h-7zM23 19h1v1h-1zM26 19h1v1h-1zM28 19h1v1h-1zM34 19h2v1h-2zM1 20h6v1h-6zM8 20h1v1h-1zM10 20h1v1h-1zM12 20h2v1h-2zM17 20h1v1h-1zM20 20h3v1h-3zM24 20h1v1h-1zM26 20h1v1h-1zM29 20h3v1h-3zM34 20h1v1h-1zM0 21h1v1h-1zM2 21h2v1h-2zM5 21h1v1h-1zM7 21h2v1h-2zM10 21h1v1h-1zM12 21h5v1h-5zM18 21h1v1h-1zM21 21h1v1h-1zM23 21h1v1h-1zM25 21h4v1h-4zM31 21h2v1h-2zM1 22h2v1h-2zM4 22h4v1h-4zM11 22h1v1h-1zM15 22h1v1h-1zM17 22h1v1h-1zM20 22h1v1h-1zM23 22h1v1h-1zM26 22h2v1h-2zM29 22h6v1h-6zM4 23h2v1h-2zM8 23h2v1h-2zM15 23h1v1h-1zM17 23h2v1h-2zM22 23h3v1h-3zM27 23h2v1h-2zM31 23h2v1h-2zM34 23h1v1h-1zM36 23h1v1h-1zM0 24h2v1h-2zM3 24h1v1h-1zM6 24h2v1h-2zM11 24h2v1h-2zM18 24h1v1h-1zM22 24h1v1h-1zM24 24h1v1h-1zM28 24h3v1h-3zM33 24h2v1h-2zM36 24h1v1h-1zM0 25h3v1h-3zM7 25h2v1h-2zM11 25h2v1h-2zM14 25h1v1h-1zM16 25h1v1h-1zM19 25h3v1h-3zM26 25h3v1h-3zM32 25h3v1h-3zM5 26h3v1h-3zM10 26h1v1h-1zM13 26h1v1h-1zM16 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM25 26h3v1h-3zM31 26h1v1h-1zM4 27h1v1h-1zM9 27h1v1h-1zM11 27h1v1h-1zM13 27h2v1h-2zM17 27h1v1h-1zM21 27h1v1h-1zM24 27h1v1h-1zM29 27h1v1h-1zM31 27h2v1h-2zM34 27h1v1h-1zM36 27h1v1h-1zM0 28h2v1h-2zM3 28h2v1h-2zM6 28h2v1h-2zM15 28h1v1h-1zM17 28h1v1h-1zM19 28h3v1h-3zM23 28h1v1h-1zM28 28h5v1h-5zM34 28h2v1h-2zM8 29h1v1h-1zM12 29h6v1h-6zM23 29h1v1h-1zM25 29h2v1h-2zM28 29h1v1h-1zM32 29h1v1h-1zM0 30h7v1h-7zM8 30h3v1h-3zM12 30h2v1h-2zM15 30h1v1h-1zM18 30h1v1h-1zM20 30h5v1h-5zM26 30h1v1h-1zM28 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM0 31h1v1h-1zM6 31h1v1h-1zM9 31h2v1h-2zM13 31h1v1h-1zM15 31h1v1h-1zM20 31h2v1h-2zM23 31h1v1h-1zM26 31h1v1h-1zM28 31h1v1h-1zM32 31h3v1h-3zM0 32h1v1h-1zM2 32h3v1h-3zM6 32h1v1h-1zM8 32h2v1h-2zM11 32h3v1h-3zM15 32h2v1h-2zM20 32h1v1h-1zM23 32h2v1h-2zM28 32h9v1h-9zM0 33h1v1h-1zM2 33h3v1h-3zM6 33h1v1h-1zM9 33h2v1h-2zM12 33h3v1h-3zM18 33h2v1h-2zM21 33h2v1h-2zM24 33h2v1h-2zM27 33h1v1h-1zM29 33h3v1h-3zM33 33h3v1h-3zM0 34h1v1h-1zM2 34h3v1h-3zM6 34h1v1h-1zM10 34h4v1h-4zM15 34h1v1h-1zM17 34h3v1h-3zM23 34h5v1h-5zM29 34h2v1h-2zM33 34h1v1h-1zM35 34h1v1h-1zM0 35h1v1h-1zM6 35h1v1h-1zM9 35h1v1h-1zM11 35h1v1h-1zM13 35h1v1h-1zM15 35h3v1h-3zM19 35h3v1h-3zM26 35h1v1h-1zM32 35h4v1h-4zM0 36h7v1h-7zM8 36h1v1h-1zM10 36h3v1h-3zM14 36h1v1h-1zM17 36h2v1h-2zM20 36h3v1h-3zM24 36h1v1h-1zM27 36h1v1h-1zM29 36h3v1h-3zM34 36h3v1h-3z"/></svg>
+            </div>
+            <div class="chest" id="chest" data-step="1"><div class="ch-lid"></div><div class="ch-body"></div></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== 16 THANK YOU ===== -->
+      <article class="page" id="p-end">
+        <div class="end-wrap">
+          <div class="end-text">
+            <h2 class="end-title in">THANK YOU</h2>
+            <p class="end-name in">Nadia Di Leo</p>
+            <p class="end-aff in">University of Foggia</p>
+            <ul class="end-mail in">
+              <li><a href="mailto:nadia.dileo@unifg.it">nadia.dileo@unifg.it</a></li>
+            </ul>
+          </div>
+          <section class="win end-qr in">
+            <div class="win-bar"><i class="bead"></i><span class="win-title">My website</span><i class="win-x"><svg><use href="#i-x"/></svg></i></div>
+            <div class="win-body">
+              <svg class="qr" viewBox="0 0 29 29" shape-rendering="crispEdges" role="img" aria-label="QR code linking to nadiadileo.neocities.org"><path d="M0 0h7v1h-7zM10 0h1v1h-1zM12 0h2v1h-2zM16 0h1v1h-1zM18 0h2v1h-2zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM11 1h2v1h-2zM14 1h3v1h-3zM19 1h2v1h-2zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h2v1h-2zM12 2h3v1h-3zM16 2h1v1h-1zM19 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h2v1h-2zM13 3h3v1h-3zM18 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h3v1h-3zM14 4h1v1h-1zM17 4h3v1h-3zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM17 5h1v1h-1zM19 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM9 7h1v1h-1zM13 7h2v1h-2zM16 7h5v1h-5zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h2v1h-2zM17 8h1v1h-1zM20 8h1v1h-1zM24 8h1v1h-1zM27 8h1v1h-1zM0 9h2v1h-2zM3 9h2v1h-2zM9 9h2v1h-2zM12 9h1v1h-1zM14 9h2v1h-2zM17 9h2v1h-2zM20 9h3v1h-3zM25 9h1v1h-1zM28 9h1v1h-1zM3 10h5v1h-5zM9 10h5v1h-5zM20 10h1v1h-1zM22 10h3v1h-3zM26 10h3v1h-3zM1 11h2v1h-2zM5 11h1v1h-1zM7 11h6v1h-6zM15 11h1v1h-1zM17 11h1v1h-1zM20 11h1v1h-1zM23 11h2v1h-2zM27 11h1v1h-1zM3 12h2v1h-2zM6 12h1v1h-1zM10 12h3v1h-3zM16 12h2v1h-2zM19 12h4v1h-4zM25 12h1v1h-1zM27 12h2v1h-2zM1 13h2v1h-2zM8 13h1v1h-1zM11 13h3v1h-3zM15 13h2v1h-2zM20 13h3v1h-3zM25 13h1v1h-1zM28 13h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM10 14h1v1h-1zM14 14h3v1h-3zM18 14h1v1h-1zM20 14h3v1h-3zM24 14h2v1h-2zM27 14h2v1h-2zM0 15h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM10 15h1v1h-1zM13 15h2v1h-2zM16 15h3v1h-3zM20 15h2v1h-2zM25 15h1v1h-1zM27 15h1v1h-1zM3 16h4v1h-4zM8 16h1v1h-1zM10 16h1v1h-1zM14 16h4v1h-4zM19 16h4v1h-4zM25 16h1v1h-1zM27 16h2v1h-2zM1 17h1v1h-1zM4 17h2v1h-2zM10 17h2v1h-2zM14 17h2v1h-2zM17 17h1v1h-1zM21 17h2v1h-2zM25 17h2v1h-2zM28 17h1v1h-1zM0 18h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM10 18h4v1h-4zM23 18h2v1h-2zM27 18h2v1h-2zM1 19h1v1h-1zM3 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM10 19h3v1h-3zM16 19h3v1h-3zM20 19h1v1h-1zM23 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM0 20h1v1h-1zM2 20h2v1h-2zM6 20h2v1h-2zM10 20h2v1h-2zM16 20h2v1h-2zM19 20h6v1h-6zM8 21h3v1h-3zM13 21h1v1h-1zM16 21h5v1h-5zM24 21h1v1h-1zM26 21h3v1h-3zM0 22h7v1h-7zM12 22h1v1h-1zM14 22h1v1h-1zM16 22h5v1h-5zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h2v1h-2zM0 23h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM11 23h4v1h-4zM17 23h2v1h-2zM20 23h1v1h-1zM24 23h2v1h-2zM27 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM8 24h4v1h-4zM14 24h1v1h-1zM17 24h2v1h-2zM20 24h5v1h-5zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM10 25h2v1h-2zM14 25h1v1h-1zM16 25h1v1h-1zM23 25h2v1h-2zM26 25h3v1h-3zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h3v1h-3zM12 26h1v1h-1zM14 26h1v1h-1zM17 26h1v1h-1zM19 26h2v1h-2zM23 26h3v1h-3zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM11 27h2v1h-2zM14 27h1v1h-1zM16 27h2v1h-2zM19 27h2v1h-2zM22 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h1v1h-1zM13 28h5v1h-5zM19 28h2v1h-2zM22 28h2v1h-2zM27 28h2v1h-2z"/></svg>
+              <p class="qr-cap">nadiadileo.neocities.org</p>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <!-- ===== 17 REFERENCES ===== -->
+      <article class="page" id="p-refs">
+        <header class="pg-head"><h2 class="pg-title">REFERENCES</h2></header>
+        <div class="refs in">
+          <p>Abt, C. C. (1970). <i>Serious games</i>. Viking Press.</p>
+          <p>Braun, V., &amp; Clarke, V. (2006). Using thematic analysis in psychology. <i>Qualitative Research in Psychology, 3</i>(2), 77–101.</p>
+          <p>Bruckman, A. (1999). Can educational be fun? In <i>Game Developers Conference</i> (Vol. 99, pp. 75–79).</p>
+          <p>Cohen, J. (1960). A coefficient of agreement for nominal scales. <i>Educational and Psychological Measurement, 20</i>(1), 37–46.</p>
+          <p>Di Leo, N. (2026). <i>The reception of Minecraft Education Edition in user reviews: An LLM-assisted thematic analysis</i>. Paper presented at the 3rd Workshop on Artificial Intelligence with and for Learning Sciences (WAILS 2026), Paris, France.</p>
+          <p>Gilardi, F., Alizadeh, M., &amp; Kubli, M. (2023). ChatGPT outperforms crowd workers for text-annotation tasks. <i>Proceedings of the National Academy of Sciences, 120</i>(30), e2305016120.</p>
+          <p>Habgood, M. P. J., &amp; Ainsworth, S. E. (2011). Motivating children to learn effectively: Exploring the value of intrinsic integration in educational games. <i>Journal of the Learning Sciences, 20</i>(2), 169–206.</p>
+          <p>Landis, J. R., &amp; Koch, G. G. (1977). The measurement of observer agreement for categorical data. <i>Biometrics, 33</i>(1), 159–174.</p>
+          <p>Pagano, D., &amp; Maalej, W. (2013). User feedback in the appstore: An empirical study. In <i>2013 21st IEEE International Requirements Engineering Conference (RE)</i> (pp. 125–134). IEEE.</p>
+          <p>Ziems, C., Held, W., Shaikh, O., Chen, J., Zhang, Z., &amp; Yang, D. (2024). Can large language models transform computational social science? <i>Computational Linguistics, 50</i>(1), 237–291.</p>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- HUD -->
+    <button class="btn btn-sm hud-lib" type="button" data-act="library" title="Back to the library (M)"><svg class="ic ic-shelf"><use href="#i-shelf"/></svg> Library</button>
+    <nav class="hotbar" id="hotbar" aria-label="Talk sections"><div class="xp"><i id="xp-fill"></i></div><div class="hb-slots" id="hb-slots"></div></nav>
+    <div class="hud-nav">
+      <button class="btn btn-sm btn-icon" id="btn-prev" type="button" aria-label="Previous"><svg class="ic ic-flip"><use href="#i-arrow"/></svg></button>
+      <button class="btn btn-sm" id="btn-next" type="button"><span id="next-lbl">Next</span> <svg class="ic"><use href="#i-arrow"/></svg></button>
+    </div>
+  </section>
+
+  <!-- ============================== OVERLAYS ============================== -->
+  <div id="zoom-layer" aria-hidden="true"></div>
+  <p id="tip" class="tip" aria-hidden="true"></p>
+
+  <section id="settings" class="win win-modal" role="dialog" aria-modal="true" aria-labelledby="set-title" hidden>
+    <div class="win-bar"><i class="bead"></i><h2 class="win-title" id="set-title">Settings</h2><button class="win-x" type="button" aria-label="Close settings" data-act="settings-close"><svg><use href="#i-x"/></svg></button></div>
+    <div class="win-body">
+      <label class="set-row"><input type="checkbox" id="opt-motion"> <span>Reduce motion</span></label>
+      <table class="keys">
+        <tr><th>Right arrow, Space, Page Down</th><td>Next, or the next step on the page</td></tr>
+        <tr><th>Left arrow, Page Up</th><td>Previous</td></tr>
+        <tr><th>Up and down arrows</th><td>Browse the shelf</td></tr>
+        <tr><th>M or Esc</th><td>Back to the library</td></tr>
+        <tr><th>F</th><td>Fullscreen</td></tr>
+        <tr><th>B</th><td>Black screen</td></tr>
+        <tr><th>S</th><td>These settings</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <div id="lightbox" class="bleed" role="dialog" aria-modal="true" aria-label="Enlarged figure" hidden><img alt=""><button class="win-x lb-close" type="button" aria-label="Close"><svg><use href="#i-x"/></svg></button></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+</div>
+
+<div id="blackout" hidden></div>
+<p id="live" class="sr-only" aria-live="polite"></p>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
